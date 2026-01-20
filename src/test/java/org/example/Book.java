@@ -1,0 +1,13 @@
+package org.example;
+
+public class Book {
+    int id;
+    String name;
+    boolean isIssued;
+
+    Book(int id, String name) {
+        this.id = id;
+        this.name = name;
+        this.isIssued = false;
+    }
+}
