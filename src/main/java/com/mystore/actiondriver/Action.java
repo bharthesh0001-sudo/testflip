@@ -12,11 +12,20 @@ import java.time.Duration;
 public class Action {
 
 
+
+
+
+
+
         //  Wait until element is visible
         public static WebElement waitForElement(WebDriver driver, WebElement element) {
             WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
             return wait.until(ExpectedConditions.visibilityOf(element));
         }
+
+
+
+
 
         public static void click(WebDriver driver, WebElement element) {
             try {
@@ -80,6 +89,7 @@ public class Action {
                 driver.switchTo().alert().accept();
             } catch (Exception e) {
                 System.out.println("No alert present");
+                System.out.println("yes");
             }
         }
 
